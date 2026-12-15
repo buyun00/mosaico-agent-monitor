@@ -1,0 +1,17 @@
+dependencies:
+  idf: ">=6.2,<6.3"
+  espressif/esp_tinyusb: "2.2.0"
+  espressif/cjson: "1.7.19"
+  espressif/esp_video: "2.5.0"
+  espressif/esp_cam_sensor: "2.6.0"
+  georgik/lua: "5.5.0~7"
+  mosaico_module_camera:
+    path: ../../../vendor/esp-mosaico-bsp/components/mosaico_module_camera
+  mosaico_module_interact:
+    path: ../../../vendor/esp-mosaico-bsp/components/mosaico_module_interact
+  mosaico_module_joystick:
+    path: ../../../vendor/esp-mosaico-bsp/components/mosaico_module_joystick
+  mosaico_network:
+    path: ../../../vendor/esp-mosaico-bsp/components/mosaico_network
+  joltwallet/littlefs: "1.22.3"
+  espressif/esp_lcd_touch: "1.2.1"

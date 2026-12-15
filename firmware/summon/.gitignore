@@ -1,0 +1,14 @@
+build/
+managed_components/
+*.log
+sdkconfig.old
+host/*.lock
+host/__pycache__/
+host/*.pid
+host/*.tmp
+host/bridge.stop
+preview/
+sim/bin/
+host/device.local
+sdkconfig
+photo*.jpg
